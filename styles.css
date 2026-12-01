@@ -19,10 +19,10 @@
 [data-theme='corporate'] {
   /* Already filled in: corporate's own #0082ce measures 4.13:1 with white, under
    * the floor. #0072b8 measures 5.12:1. Measure your replacement the same way. */
-  --color-primary: #0072b8;
+  --color-primary: #78BC61;
   /* The same for green: corporate's #00a43b measures 3.29:1 with white.
    * #15803d measures 5.02:1. */
-  --color-success: #15803d;
+  --color-lime: #C0C781;
   /* --color-primary-content: #______; */
   /* --color-neutral: #______; */
 }
