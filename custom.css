@@ -1,10 +1,60 @@
 [data-theme='corporate'] {
-  --color-primary: #78BC61;
-  --color-lime: #C0C781;
-  --color-sand: #E6C1A0;
-  --color-red: #E9806E;
-  --color-yellow: #F5EDC7;
+    --color-primary: #78BC61;
+    --color-lime: #C0C781;
+    --color-sand: #E6C1A0;
+    --color-red: #E9806E;
+    --color-yellow: #F5EDC7;
+    --color-darkgreen: #55734b;
 }
+
 .bg-neutral {
-    background-color: var(--color-primary) ;
+    background-color: var(--color-primary);
+}
+
+.bg-base-200 {
+    background-color: var(--color-primary);
+}
+
+
+.text-base-content {
+    color: #55734b;
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Rounded images */
+img {
+    border-radius: 15px;
+}
+
+/* Make images fit their sections */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Add space between sections */
+section {
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+/* Make buttons grow when hovered */
+button:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+/* Make headings stand out */
+h1 {
+    letter-spacing: -1px;
+    line-height: 1.2;
+}
+
+/* Make the website easier to read */
+p {
+    line-height: 1.8;
 }
